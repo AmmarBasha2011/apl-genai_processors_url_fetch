@@ -1,0 +1,20 @@
+{
+  "name": "genai_processors_url_fetch",
+  "package": "genai-processors-url-fetch",
+  "version": "1.0.0",
+  "title": "مكتبة genai_processors_url_fetch للغة APL",
+  "description": "مكتبة genai_processors_url_fetch للغة APL. كلمات عربية للغة APL تلف حزمة genai_processors_url_fetch.",
+  "entry": "genai_processors_url_fetch_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "genai-processors-url-fetch"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "genai_processors_url_fetch"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-genai_processors_url_fetch"
+}
