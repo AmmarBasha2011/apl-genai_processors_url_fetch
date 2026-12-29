@@ -1,3 +1,5 @@
+Last updated: 2026-12-28
+
 # مكتبة genai_processors_url_fetch للغة APL
 
 مكتبة genai_processors_url_fetch للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `genai_processors_url_fetch`.
